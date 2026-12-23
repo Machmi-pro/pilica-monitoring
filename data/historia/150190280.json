@@ -3988,5 +3988,12 @@
     "trend": 1,
     "procent_zakresu": 23.1,
     "procent_do_alarmowego": 76.4
+  },
+  {
+    "data_pomiaru": "2026-12-23T18:40:00Z",
+    "poziom_cm": 192.0,
+    "trend": 1,
+    "procent_zakresu": 23.6,
+    "procent_do_alarmowego": 76.8
   }
 ]
