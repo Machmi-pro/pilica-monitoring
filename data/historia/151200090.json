@@ -4030,5 +4030,12 @@
     "trend": 1,
     "procent_zakresu": 4.4,
     "procent_do_alarmowego": 26.2
+  },
+  {
+    "data_pomiaru": "2026-12-25T15:30:00Z",
+    "poziom_cm": 41.0,
+    "trend": -1,
+    "procent_zakresu": 4.1,
+    "procent_do_alarmowego": 25.6
   }
 ]
